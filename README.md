@@ -14,7 +14,7 @@ A small web app that uses an Artificial Neural Network (ANN) to predict the `Tar
 from its sensor readings. It was built for **AI Lab Task 5** (SZABIST) and deploys the ANN trained in Lab Task 4.
 
 - **Problem type:** regression (the prediction is a number)
-- **Dataset:** Wind Turbine Sensor Data, 909,604 rows, 16 turbines — source: **[ADD DATASET NAME/LINK AND LICENSE HERE]**
+- **Dataset:** Wind Turbine Sensor Data, 909,604 rows, 16 turbines — source: **Wind Turbine Sensor Data for Power Prediction**
 - **Model:** 31 inputs → 64 → 32 → 1 neurons, Tanh hidden layers, MSE loss, Adam optimizer
 - **Test performance:** RMSE 0.9277, R² 0.8740 (80/20 split, random_state = 42)
 
