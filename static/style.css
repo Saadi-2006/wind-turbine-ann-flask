@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #f2f5f9; color: #1f2933; line-height: 1.5; }
+.wrap { max-width: 900px; margin: 0 auto; padding: 0 16px; }
+header { background: #1f3864; color: #fff; }
+header .wrap { display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; flex-wrap: wrap; gap: 8px; }
+header a { color: #fff; text-decoration: none; }
+.brand { font-weight: bold; font-size: 1.15rem; }
+nav a { margin-left: 16px; }
+nav a:hover { text-decoration: underline; }
+.card { background: #fff; border-radius: 8px; padding: 22px; margin: 20px 0; box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+h1 { margin-top: 0; color: #1f3864; font-size: 1.6rem; }
+h2 { margin-top: 0; color: #2f5496; font-size: 1.2rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+.field label { display: block; font-weight: bold; margin-bottom: 4px; font-size: .92rem; }
+input, select { width: 100%; padding: 9px; border: 1px solid #b8c2cc; border-radius: 5px; font-size: 1rem; }
+.has-error input, .has-error select { border-color: #c0392b; background: #fdf0ee; }
+.error { color: #c0392b; font-size: .85rem; display: block; margin-top: 3px; }
+.alert { background: #fdf0ee; border: 1px solid #c0392b; color: #8e2a1f; padding: 10px 14px; border-radius: 5px; margin-bottom: 16px; }
+.actions { margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap; }
+.button { display: inline-block; background: #2f5496; color: #fff; border: 0; padding: 10px 20px; border-radius: 5px; font-size: 1rem; cursor: pointer; text-decoration: none; }
+.button:hover { background: #1f3864; }
+.button.secondary { background: #6b7a8c; }
+.result { text-align: center; }
+.result .label { margin: 0; color: #52606d; }
+.result .big { font-size: 3rem; font-weight: bold; color: #1f3864; margin: 6px 0 16px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid #e4e9ef; }
+th { width: 55%; color: #52606d; font-weight: normal; }
+footer { text-align: center; color: #6b7a8c; font-size: .85rem; padding: 10px 16px 24px; }

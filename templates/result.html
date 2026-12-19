@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Result - Wind Turbine ANN{% endblock %}
+{% block content %}
+<section class="card result">
+  <h1>Prediction result</h1>
+  <p class="label">Predicted Target value</p>
+  <p class="big">{{ "%.2f"|format(result) }}</p>
+  <a class="button" href="{{ url_for('predict') }}">Make another prediction</a>
+</section>
+<section class="card">
+  <h2>Inputs you submitted</h2>
+  <table>
+    <tr><th>Turbine</th><td>{{ values.turbine_id }}</td></tr>
+    <tr><th>Month / hour</th><td>{{ values.month }} / {{ values.hour }}</td></tr>
+    {% for f in fields %}
+    <tr><th>{{ f.label }}</th><td>{{ values[f.name] }}</td></tr>
+    {% endfor %}
+  </table>
+</section>
+{% endblock %}

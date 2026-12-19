@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+# the raw dataset is large (250 MB) and is not stored in the repo
+*.csv

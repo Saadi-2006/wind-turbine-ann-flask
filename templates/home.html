@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <h1>Wind Turbine Sensor Predictor</h1>
+  <p>This web app uses an Artificial Neural Network (ANN) trained on wind turbine sensor data
+     to predict the <strong>Target</strong> value (a continuous number) from the readings of one turbine.</p>
+  <ol>
+    <li>Open the <strong>Predict</strong> page.</li>
+    <li>Choose the turbine and the date and time of the reading.</li>
+    <li>Enter the 13 sensor values (or press <em>Fill example values</em>).</li>
+    <li>Press <strong>Predict</strong> to see the result.</li>
+  </ol>
+  <a class="button" href="{{ url_for('predict') }}">Start predicting</a>
+</section>
+<section class="card">
+  <h2>About the model</h2>
+  <ul>
+    <li>Problem type: regression (predicts a number)</li>
+    <li>Network: 31 inputs &rarr; 64 &rarr; 32 &rarr; 1 neurons (Tanh hidden layers)</li>
+    <li>Test performance: RMSE {{ info.test_rmse }}, R&sup2; {{ info.test_r2 }}</li>
+    <li>Dataset: Wind Turbine Sensor Data (16 turbines, 909,604 readings)</li>
+  </ul>
+</section>
+{% endblock %}

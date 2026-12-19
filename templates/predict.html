@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}Predict - Wind Turbine ANN{% endblock %}
+{% block content %}
+<section class="card">
+  <h1>Enter sensor readings</h1>
+  {% if errors %}
+  <div class="alert">Please fix the {{ errors|length }} highlighted field(s) below and try again.</div>
+  {% endif %}
+  <form method="post" action="{{ url_for('predict') }}" novalidate>
+    <div class="grid">
+      <div class="field {% if errors.turbine_id %}has-error{% endif %}">
+        <label for="turbine_id">Turbine</label>
+        <select id="turbine_id" name="turbine_id">
+          <option value="">-- choose --</option>
+          {% for t in turbines %}
+          <option value="{{ t }}" {% if form.get('turbine_id') == t %}selected{% endif %}>{{ t }}</option>
+          {% endfor %}
+        </select>
+        {% if errors.turbine_id %}<span class="error">{{ errors.turbine_id }}</span>{% endif %}
+      </div>
+      <div class="field {% if errors.timestamp %}has-error{% endif %}">
+        <label for="timestamp">Date and time of reading</label>
+        <input type="datetime-local" id="timestamp" name="timestamp" value="{{ form.get('timestamp', '') }}">
+        {% if errors.timestamp %}<span class="error">{{ errors.timestamp }}</span>{% endif %}
+      </div>
+      {% for f in fields %}
+      <div class="field {% if errors[f.name] %}has-error{% endif %}">
+        <label for="{{ f.name }}">{{ f.label }}</label>
+        <input type="text" inputmode="decimal" id="{{ f.name }}" name="{{ f.name }}"
+               value="{{ form.get(f.name, '') }}" data-example="{{ '%.4g' % f.example }}"
+               placeholder="{{ '%.4g' % f.min }} to {{ '%.4g' % f.max }}">
+        {% if errors[f.name] %}<span class="error">{{ errors[f.name] }}</span>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+    <div class="actions">
+      <button type="submit" class="button">Predict</button>
+      <button type="button" class="button secondary" id="fill">Fill example values</button>
+    </div>
+  </form>
+</section>
+<script>
+document.getElementById("fill").addEventListener("click", function () {
+  document.querySelectorAll("input[data-example]").forEach(function (el) { el.value = el.dataset.example; });
+  document.getElementById("timestamp").value = "2021-06-15T12:00";
+  var t = document.getElementById("turbine_id");
+  if (!t.value && t.options.length > 1) { t.selectedIndex = 1; }
+});
+</script>
+{% endblock %}

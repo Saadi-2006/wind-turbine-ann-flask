@@ -1,0 +1,137 @@
+{
+  "feature_columns": [
+    "active_power_calculated_by_converter",
+    "active_power_raw",
+    "ambient_temperature",
+    "generator_speed",
+    "generator_winding_temp_max",
+    "grid_power10min_average",
+    "nc1_inside_temp",
+    "nacelle_temp",
+    "reactice_power_calculated_by_converter",
+    "reactive_power",
+    "wind_direction_raw",
+    "wind_speed_raw",
+    "wind_speed_turbulence",
+    "month",
+    "hour",
+    "turbine_id_Turbine_01",
+    "turbine_id_Turbine_10",
+    "turbine_id_Turbine_103",
+    "turbine_id_Turbine_105",
+    "turbine_id_Turbine_108",
+    "turbine_id_Turbine_120",
+    "turbine_id_Turbine_123",
+    "turbine_id_Turbine_13",
+    "turbine_id_Turbine_139",
+    "turbine_id_Turbine_14",
+    "turbine_id_Turbine_15",
+    "turbine_id_Turbine_158",
+    "turbine_id_Turbine_18",
+    "turbine_id_Turbine_19",
+    "turbine_id_Turbine_20",
+    "turbine_id_Turbine_97"
+  ],
+  "sensor_columns": [
+    "active_power_calculated_by_converter",
+    "active_power_raw",
+    "ambient_temperature",
+    "generator_speed",
+    "generator_winding_temp_max",
+    "grid_power10min_average",
+    "nc1_inside_temp",
+    "nacelle_temp",
+    "reactice_power_calculated_by_converter",
+    "reactive_power",
+    "wind_direction_raw",
+    "wind_speed_raw",
+    "wind_speed_turbulence"
+  ],
+  "turbines": [
+    "Turbine_01",
+    "Turbine_10",
+    "Turbine_103",
+    "Turbine_105",
+    "Turbine_108",
+    "Turbine_120",
+    "Turbine_123",
+    "Turbine_13",
+    "Turbine_139",
+    "Turbine_14",
+    "Turbine_15",
+    "Turbine_158",
+    "Turbine_18",
+    "Turbine_19",
+    "Turbine_20",
+    "Turbine_97"
+  ],
+  "ranges": {
+    "active_power_calculated_by_converter": {
+      "min": 0.0,
+      "max": 1999.99985758464,
+      "median": 379.9899291992185
+    },
+    "active_power_raw": {
+      "min": 8.443594197160561e-06,
+      "max": 1999.9844563802103,
+      "median": 383.9859263102215
+    },
+    "ambient_temperature": {
+      "min": 5.61654138565063,
+      "max": 48.0890167236328,
+      "median": 27.919034576416
+    },
+    "generator_speed": {
+      "min": 0.0,
+      "max": 1267.140625,
+      "median": 884.068501790365
+    },
+    "generator_winding_temp_max": {
+      "min": 25.6363655726115,
+      "max": 129.84640502929702,
+      "median": 60.034489631652804
+    },
+    "grid_power10min_average": {
+      "min": 0.0,
+      "max": 1999.9914550781305,
+      "median": 391.3031870524085
+    },
+    "nc1_inside_temp": {
+      "min": 11.1419222354889,
+      "max": 52.7900301615397,
+      "median": 31.762945969899498
+    },
+    "nacelle_temp": {
+      "min": 16.010217666626,
+      "max": 48.406106313069714,
+      "median": 31.961610078811674
+    },
+    "reactice_power_calculated_by_converter": {
+      "min": -318.3937214740685,
+      "max": 523.892695109049,
+      "median": 92.0058263142904
+    },
+    "reactive_power": {
+      "min": -5.4616071701049815,
+      "max": 592.815938313802,
+      "median": 107.6333777109785
+    },
+    "wind_direction_raw": {
+      "min": 0.3096923828125,
+      "max": 359.455530802409,
+      "median": 232.82115936279303
+    },
+    "wind_speed_raw": {
+      "min": 0.904499982794126,
+      "max": 19.7950007120768,
+      "median": 5.637206594149271
+    },
+    "wind_speed_turbulence": {
+      "min": 0.0,
+      "max": 9.53476905822754,
+      "median": 0.5838627725839616
+    }
+  },
+  "test_rmse": 0.9277,
+  "test_r2": 0.874
+}
